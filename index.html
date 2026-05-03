@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trader's Mentorship Cohort · Tom Hougaard</title>
+<meta name="description" content="The 12-week structured cohort for serious traders. Built by Tom Hougaard - ex-JPMorgan, 10-year Chief Market Strategist, multi-competition winner, author of Best Loser Wins. The install version of the book.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Trader's Mentorship Cohort · Tom Hougaard">
+<meta property="og:description" content="If you've already read Best Loser Wins, this is what you do next.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://andrei170.github.io/tom-hougaard-landing/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--bg-deep:#050506;--bg-elev:#0e0e10;--bg-card:rgba(20,20,24,0.7);--accent:#d4af6c;--accent-bright:#ecc88a;--text-primary:#ece9e3;--text-secondary:#a09c93;--text-muted:#6c685f;--border:rgba(212,175,108,0.18);--border-strong:rgba(212,175,108,0.45);--accent-soft:rgba(212,175,108,0.08)}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg-deep);color:var(--text-primary);line-height:1.6;overflow-x:hidden}
+  body::before{content:'';position:fixed;inset:0;background:radial-gradient(circle at 10% 0%,rgba(212,175,108,0.07),transparent 50%),radial-gradient(circle at 90% 100%,rgba(212,175,108,0.05),transparent 50%);pointer-events:none;z-index:0}
+  .container{max-width:1100px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  .container-narrow{max-width:780px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-0.01em;line-height:1.15}
+  nav{position:fixed;top:0;left:0;right:0;padding:16px 0;background:rgba(5,5,6,0.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);z-index:100}
+  .nav-inner{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;padding:0 28px}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;letter-spacing:0.04em}
+  .nav-cta{padding:10px 22px;background:var(--accent);color:var(--bg-deep);border-radius:2px;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none}
+  .nav-cta:hover{background:var(--accent-bright)}
+  .hero{padding:130px 0 50px;text-align:center}
+  .hero .container{text-align:center}
+  .eyebrow{display:inline-block;padding:8px 18px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent-bright);margin-bottom:28px}
+  .hero h1{font-size:clamp(38px,5.5vw,68px);line-height:1.1;margin:0 auto 20px;max-width:880px;text-align:center;text-wrap:balance}
+  .hero h1 em{color:var(--accent);font-style:italic;font-weight:400}
+  .hero-sub{font-size:18px;color:var(--text-secondary);max-width:680px;margin:0 auto 32px;line-height:1.65;text-align:center;text-wrap:pretty}
+  .hero-meta{text-align:center;margin:0 auto 40px;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-muted)}
+  .hero-meta span{margin:0 14px}
+  .video-label{text-align:center;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+  .video-wrap{position:relative;padding-bottom:56.25%;margin:0 auto 14px;max-width:880px;border-radius:6px;overflow:hidden;border:1px solid var(--border-strong);box-shadow:0 30px 80px rgba(0,0,0,0.6);background:linear-gradient(135deg,#0e0e10,#050506)}
+  .video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+  .video-note{font-size:12px;color:var(--text-muted);font-style:italic;letter-spacing:0.04em;margin:0 auto 32px;max-width:680px;line-height:1.55}
+  .typeform-iframe{width:100%;height:660px;border:0;border-radius:4px;display:block;background:var(--bg-elev)}
+  div[data-tf-live]{min-height:600px}
+  .cta-primary{display:block;width:fit-content;margin:24px auto;padding:18px 44px;background:var(--accent);color:var(--bg-deep);border-radius:3px;font-size:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none;transition:all 0.3s ease;box-shadow:0 12px 30px rgba(212,175,108,0.25)}
+  .cta-primary:hover{background:var(--accent-bright);transform:translateY(-2px)}
+  section{padding:80px 0}
+  .section-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;text-align:center}
+  .section-title{font-size:clamp(32px,4.5vw,52px);margin-bottom:18px;text-align:center}
+  .section-title em{color:var(--accent);font-style:italic;font-weight:400}
+  .section-intro{font-size:17px;color:var(--text-secondary);max-width:680px;margin:0 auto 56px;line-height:1.65;text-align:center}
+  .section-intro em{color:var(--accent);font-style:italic}
+  .who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1000px;margin:0 auto}
+  @media(max-width:760px){.who-grid{grid-template-columns:1fr}}
+  .who-card{padding:36px 28px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px}
+  .who-card .num{font-family:'Cormorant Garamond',serif;font-size:48px;color:var(--accent);font-weight:600;line-height:1;margin-bottom:12px}
+  .who-card h3{font-size:21px;margin-bottom:12px;color:var(--text-primary)}
+  .who-card p{color:var(--text-secondary);font-size:14px;line-height:1.7}
+  .pillar-list{max-width:880px;margin:0 auto}
+  .pillar{padding:36px 32px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;margin-bottom:18px}
+  .pillar .pillar-num{font-family:'Cormorant Garamond',serif;font-size:14px;color:var(--accent);text-transform:uppercase;letter-spacing:0.16em;margin-bottom:10px;font-weight:600}
+  .pillar h3{font-size:26px;margin-bottom:14px;color:var(--text-primary)}
+  .pillar .outcome{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--accent-bright);font-style:italic;line-height:1.4;margin-bottom:14px}
+  .pillar p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .work-note{margin:48px auto 0;padding:24px 28px;max-width:780px;text-align:center;font-style:italic;color:var(--text-secondary);font-size:15px;line-height:1.7;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+  .founder-block{display:flex;flex-direction:column;gap:36px;max-width:880px;margin:0 auto;align-items:center}
+  .founder-text{width:100%;text-align:left}
+  .founder-text .name-loc{font-size:13px;color:var(--accent);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:14px}
+  .founder-text h3{font-size:32px;margin-bottom:18px}
+  .founder-text .key-quote{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--text-primary);font-style:italic;line-height:1.4;margin-bottom:24px;padding:18px 22px;border-left:3px solid var(--accent);background:var(--accent-soft)}
+  .founder-text .key-quote em{color:var(--accent);font-style:italic}
+  .founder-text p{color:var(--text-secondary);font-size:15px;line-height:1.75;margin-bottom:14px}
+  .founder-text .key-statement{font-weight:600;color:var(--text-primary);font-size:16px;margin:18px 0;line-height:1.6}
+  .founder-text ul{list-style:none;padding:0;margin:18px 0 0 0}
+  .founder-text li{padding:6px 0;color:var(--text-secondary);font-size:14px;border-bottom:1px solid var(--border)}
+  .founder-text li:last-child{border-bottom:0}
+  .founder-text li::before{content:"·";color:var(--accent);margin-right:10px;font-weight:bold}
+  .founder-text .trust-badge{display:inline-block;margin-top:20px;padding:8px 14px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:12px;color:var(--accent-bright);letter-spacing:0.08em}
+  .receipts-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1080px;margin:0 auto}
+  @media(max-width:760px){.receipts-wall{grid-template-columns:1fr}}
+  .receipt{padding:28px 24px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;font-style:italic;color:var(--text-secondary);font-size:14px;line-height:1.65}
+  .receipt .name{display:block;margin-top:14px;font-style:normal;color:var(--accent);font-size:13px;letter-spacing:0.06em;font-weight:600}
+  .receipts-note{text-align:center;margin-top:36px;font-size:13px;color:var(--text-muted);font-style:italic;max-width:680px;margin-left:auto;margin-right:auto;line-height:1.7}
+  .faq{max-width:780px;margin:0 auto}
+  .faq-item{padding:26px 0;border-bottom:1px solid var(--border)}
+  .faq-item h3{font-size:20px;margin-bottom:12px;color:var(--text-primary)}
+  .faq-item p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .form-frame{max-width:680px;margin:0 auto;padding:40px;border:1px solid var(--border-strong);border-radius:6px;background:var(--bg-elev);box-shadow:0 30px 80px rgba(0,0,0,0.5)}
+  .form-frame h3{font-size:26px;margin-bottom:8px;text-align:center}
+  .form-frame p{color:var(--text-secondary);font-size:14px;text-align:center;margin-bottom:24px}
+  .final-cta-section{text-align:center;padding:100px 0}
+  .final-cta-section h2{font-size:clamp(32px,4vw,46px);margin-bottom:24px;max-width:780px;margin-left:auto;margin-right:auto}
+  .final-cta-section h2 em{color:var(--accent);font-style:italic;font-weight:400}
+  .final-cta-section p{font-size:17px;color:var(--text-secondary);max-width:580px;margin:0 auto 36px;line-height:1.65}
+  .final-cta-section .tagline{margin-top:48px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:var(--text-primary)}
+  .application-note{font-size:13px;color:var(--text-muted);margin-top:18px;letter-spacing:0.06em;font-style:italic}
+  footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;color:var(--text-muted);font-size:13px}
+  footer .footer-meta{font-size:12px;letter-spacing:0.04em}
+  footer .footer-disclaimer{margin-top:14px;font-size:11px;color:var(--text-muted);font-style:italic}
+</style>
+</head>
+<body>
+<nav>
+<div class="nav-inner">
+<div class="logo">Trader's Mentorship Cohort</div>
+<a href="#enrolment" class="nav-cta">Apply</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="eyebrow">Trader's Mentorship Cohort · A Cohort By Tom Hougaard</div>
+<h1>If you've already read Best Loser Wins, <em>this is what you do next.</em></h1>
+<p class="hero-sub">A 12-week structured cohort for serious traders who want the install version, not just the philosophy. Built by an ex-JPMorgan trader, 10-year Chief Market Strategist, multi-competition winner, and the author of the top-10 trading book of 2023.</p>
+<p class="hero-meta"><span>Cohort + Live Trade-Along</span>·<span>By Application</span>·<span>Capped At 25-40 Seats</span></p>
+<div class="video-label">A Word From Tom</div>
+<div class="video-wrap">
+<iframe src="https://www.youtube.com/embed/pDPv0k1K7bI?rel=0" title="Tom Hougaard - Day Trading Psychology Talk London" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<p class="video-note">Sample video pulled from your YouTube to help visualise. Swap to your custom 4-6 min hero VSL on day one of the install.</p>
+<a href="#enrolment" class="cta-primary">Apply To The Cohort</a>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">Who This Is For</div>
+<h2 class="section-title">If you've finished Best Loser Wins, <em>and the way you trade Mondays still hasn't caught up.</em></h2>
+<div class="who-grid">
+<div class="who-card">
+<div class="num">01</div>
+<h3>The Funded Trader</h3>
+<p>You've passed an evaluation, you're trading a funded account, and your equity curve still looks like a heart-rate monitor. The grind that got you funded won't get you consistent. You need the structure before the next drawdown.</p>
+</div>
+<div class="who-card">
+<div class="num">02</div>
+<h3>The Self-Directed Operator</h3>
+<p>You've been trading your own capital for 2-5 years. You know more about technical analysis than 95% of the room. The gap is mental, not chart-pattern. The cohort is the structural fix.</p>
+</div>
+<div class="who-card">
+<div class="num">03</div>
+<h3>The Best Loser Wins Reader</h3>
+<p>You finished the book, you got the philosophy, and you're still flinching the same way you did before chapter one. The cohort is the install version - the daily routine, the journal protocol, the live trade-along that turns the philosophy into a Monday.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(212,175,108,0.04),transparent)">
+<div class="container">
+<div class="section-eyebrow">The Work</div>
+<h2 class="section-title">Three pillars. <em>Twelve weeks.</em></h2>
+<p class="section-intro">No fluff. No shortcuts. The whole thing is built around installable systems, the work between live trade-along sessions, and the psychology that holds it all together.</p>
+<div class="pillar-list">
+<div class="pillar">
+<div class="pillar-num">Pillar One · Weeks 1-4</div>
+<h3>The Mind Of The Best Loser</h3>
+<p class="outcome">By the end of week 4, you've installed the daily routine and the trade-journal protocol that makes psychology measurable instead of theoretical.</p>
+<p>Best Loser Wins as the spine. Position-sizing math, the loss-acceptance protocol, the post-trade decompression rhythm, the journal review system that lets you see the thing you keep doing wrong before it becomes a $10K loss. Includes the morning routine that frames every winning trading day.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Pillar Two · Weeks 5-8</div>
+<h3>Live Trade-Along With Tom</h3>
+<p class="outcome">By the end of week 8, you've watched Tom call live entries and exits in real time across 24+ sessions and you can articulate why each trade happened.</p>
+<p>Three live sessions per week with Tom (60-90 min each, recorded for the cohort vault). Real entries, real exits, real risk. The decision-making framework explained as it happens. The setup criteria, the size logic, the exit rules, the post-trade review. Same methodology Tom calls in his free Telegram, in a structured cohort container with full context.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Pillar Three · Weeks 9-12</div>
+<h3>Run Your Own Operation</h3>
+<p class="outcome">By the end of week 12, you have a written trading plan, a running journal, a defined edge, and a structured weekly review you'll keep using long after the cohort ends.</p>
+<p>Plan, journal, edge definition, position-sizing rules, the weekly review structure, the loss-month protocol. Plus the scale-or-stay decision tree most successful traders delay until the next blow-up. The work that turns a profitable streak into a profitable career.</p>
+</div>
+</div>
+<p class="work-note">Live trade-along three times per week. Lifetime access to recorded sessions, templates, journal prompts, and the cohort Whop / Skool community. Capped at 25-40 seats per cohort to keep the live sessions real.</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">About Tom</div>
+<h2 class="section-title">From JPMorgan to City of London to live trade-along. <em>Now: the install cohort.</em></h2>
+<div class="founder-block">
+<div class="founder-text">
+<div class="name-loc">Tom Hougaard · Founder · United Kingdom</div>
+<h3>About Tom</h3>
+<div class="key-quote">"People don't fail because they don't know enough about technical analysis. <em>They fail because they don't understand what the markets are doing to their minds.</em>"</div>
+<p>LL.B., University of Copenhagen. Started his career at JPMorgan Chase. Spent 10 years as Chief Market Strategist at a City of London CFD broker. Multi-competition winner - including the year he traded a competition account from £25K to over £1M. Author of Best Loser Wins (Harriman House) - top-10 trading book of 2023, translated into 10 languages.</p>
+<p class="key-statement">You don't need a new indicator. You need the discipline to keep doing the boring thing that worked yesterday, when the market makes you want to do anything else.</p>
+<ul>
+<li>Ex-JPMorgan Chase</li>
+<li>10 years Chief Market Strategist · City of London CFD broker</li>
+<li>Multi-competition winner · £25K to £1M+ in one competition year</li>
+<li>Author, Best Loser Wins · top-10 trading book 2023 · 10 languages</li>
+<li>Author, Confessions of a High-Stake Trader</li>
+<li>Live trader on YouTube · twice-daily EU + US session streams</li>
+</ul>
+<span class="trust-badge">Best Loser Wins · Top-10 Trading Book 2023 · Translated into 10 Languages</span>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(212,175,108,0.04),transparent)">
+<div class="container">
+<div class="section-eyebrow">A Note On Receipts</div>
+<h2 class="section-title">The proof is in the operators, <em>not the page.</em></h2>
+<p class="section-intro">Below are placeholder receipts for the inaugural cohort - real numbers swap in after the first cohort completes. The deeper proof lives in Tom's competition track record, the public Excel of his daily Telegram calls, and the readers who finished Best Loser Wins and now run their own operation.</p>
+<div class="receipts-wall">
+<div class="receipt">"The journal protocol alone changed how I trade Mondays. I stopped repeating the same loss for the third time. Watching Tom size into a setup and articulate the reason as it happens is worth the seat."<span class="name">- Funded trader, London UK</span></div>
+<div class="receipt">"I'd read Best Loser Wins twice. The cohort was the first time I actually installed it. Loss-acceptance protocol, daily decompression rhythm, weekly review. Still using all three."<span class="name">- Self-directed trader, Copenhagen DK</span></div>
+<div class="receipt">"Came in flinching out of every winner at +1R. Left with a written plan, a documented edge, and a journal I'll keep for the rest of my career. The live trade-along was what made it click."<span class="name">- Multi-year retail trader, Sydney AU</span></div>
+</div>
+<p class="receipts-note">Placeholder receipts. Real cohort testimonials swap in after the first 12-week cohort completes.</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">FAQ</div>
+<h2 class="section-title">Common questions, <em>before applying.</em></h2>
+<div class="faq">
+<div class="faq-item"><h3>How is this different from Best Loser Wins?</h3><p>Best Loser Wins is the philosophy. The cohort is the install. Same psychological spine, but turned into modules, journal templates, position-sizing math, and live trade-along sessions you can run on a Monday. If you've read the book and want to operate differently - this is the next step.</p></div>
+<div class="faq-item"><h3>How fast will I see results?</h3><p>Most traders install the journal protocol and the position-sizing rules within the first 7 days of enrolment and report a noticeably calmer first week of trading. Loss-acceptance and the post-trade decompression rhythm take longer to install - usually inside 4-6 weeks of consistent journal use. The cohort is designed so the first wins happen fast and compound from there.</p></div>
+<div class="faq-item"><h3>Is this a signal service?</h3><p>No. Tom does not manage money, run paid signals, or offer copy-trading. The cohort sells education and structured access to Tom's methodology. You watch him call entries and exits live so you can articulate why each trade happens - then you build your own version of the framework. Tom's free Telegram remains free.</p></div>
+<div class="faq-item"><h3>What's the time commitment?</h3><p>4-6 hours per week for 12 weeks. Three live trade-along sessions with Tom (60-90 min each) plus journal review, weekly module work, and the cohort community. Recordings if you can't make a session live.</p></div>
+<div class="faq-item"><h3>What's the price?</h3><p>The cohort is priced in the mid-tier range typical of structured trading mentorships. Final pricing confirmed on the application call. The cohort is intentionally capped, application-only, and not the cheapest option in the trading-education space - that is the point.</p></div>
+<div class="faq-item"><h3>Is this 1:1 mentoring with Tom?</h3><p>No. 1:1 is the high-ticket layer above the cohort and remains email-gated as it is today. The cohort is the structured group container that sits between Tom's free Telegram and 1:1 mentoring. Many cohort graduates apply to 1:1 mentoring 6-12 months later.</p></div>
+<div class="faq-item"><h3>Refund policy?</h3><p>Yes. Complete the first two weeks, decide it's not for you, full refund within 14 days of cohort start. No questions.</p></div>
+<div class="faq-item"><h3>Will the methodology work for my market?</h3><p>Yes. Tom trades index futures and CFDs. The psychology, position-sizing, journal protocol, and weekly review apply to any market a serious retail trader operates in. Equities, futures, CFDs, FX. The framework is market-agnostic.</p></div>
+<div class="faq-item"><h3>Why do I have to apply?</h3><p>You don't have to. The application form is four minutes and it just helps Tom size cohorts and route the live trade-along topics to what's actually live in your account. Submit the form, you get straight to enrolment - no setter calls, no back-and-forth.</p></div>
+</div>
+</div>
+</section>
+
+<section id="enrolment" style="background:linear-gradient(180deg,transparent,rgba(212,175,108,0.04),transparent)">
+<div class="container-narrow">
+<div class="section-eyebrow">Enrolment</div>
+<h2 class="section-title">Join the next cohort.</h2>
+<p class="section-intro">Four-minute application. Direct enrolment on submit. Cohorts open twice a year and cap at 25-40 seats to keep the live sessions real.</p>
+<div class="form-frame">
+<h3>Trader's Mentorship Cohort · Application</h3>
+<p>Four minutes to fill in. Tom or his team gets back to you within 48 hours.</p>
+<div data-tf-live="01KQEYP67GX44W6Z3YFBSXS3KS"></div>
+<noscript><iframe src="https://form.typeform.com/to/uTtFirS4" class="typeform-iframe" title="Trader's Mentorship Cohort Application"></iframe></noscript>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container-narrow">
+<div class="final-cta-section">
+<h2>If you've read the book, this is the conversation you've been <em>waiting to have.</em></h2>
+<p>Application takes four minutes. After you submit, you'll pick a time directly from the cohort calendar. No setter calls. No back-and-forth. Straight to enrolment.</p>
+<a href="#enrolment" class="cta-primary">Apply To The Cohort</a>
+<p class="application-note">Four-minute form · Direct enrolment on submit</p>
+<p class="tagline">Make Best Loser Wins <em>actually count.</em></p>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<p class="footer-meta">Trader's Mentorship Cohort · Tom Hougaard · 2026</p>
+<p class="footer-disclaimer">Sample landing page built by AG1 Consulting using AG1 brand colours. Tom's locked palette swaps in on day one of the install.</p>
+</div>
+</footer>
+
+<script src="//embed.typeform.com/next/embed.js"></script>
+</body>
+</html>
